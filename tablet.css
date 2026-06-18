@@ -1,0 +1,225 @@
+@media (min-width: 768px) and (max-width: 1024px) {
+  #header_text_container {
+    display: none;
+  }
+  .menu_icon {
+    display: flex;
+  }
+  #header_container {
+    display: flex;
+    justify-content: space-between;
+  }
+  #big_tidle {
+    display: flex;
+    justify-content: center;
+    padding-top: 12px;
+  }
+  #mini_tidle {
+    width: 444px;
+    height: 48px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+  }
+  .hero1 {
+    width: 100%;
+    height: 650px;
+  }
+  .tab_warp_hero2 {
+    background: url(./desktop_zurag/air_pod4.jpg) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    width: 49%;
+    height: 490px;
+  }
+  .hero3 {
+    display: none;
+  }
+  .warp_hero1 {
+    width: 100%;
+  }
+  .warp_hero2 {
+    display: none;
+  }
+  .warp_hero3 {
+    display: none;
+  }
+  .warp_hero4 {
+    display: none;
+  }
+  .warp_hero5 {
+    display: none;
+  }
+  .warp_hero6 {
+    display: none;
+  }
+  .tab_warp_hero3 {
+    background: url(./desktop_zurag/watch_two.jpg) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    width: 49%;
+    height: 490px;
+  }
+  .tab_warp_hero4 {
+    background: url(./desktop_zurag/macbook_two.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    width: 49%;
+    height: 490px;
+  }
+  .tab_warp_hero5 {
+    background: url(./desktop_zurag/msr.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    width: 49%;
+    height: 490px;
+  }
+  .tab_warp_hero6 {
+    background: url(./desktop_zurag/phone_logos.jpg) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    width: 49%;
+    height: 490px;
+  }
+  .tab_warp_hero7 {
+    background: url(./desktop_zurag/apple_two.png) no-repeat center center;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    width: 49%;
+    height: 490px;
+  }
+  #scroll1 {
+    display: none;
+  }
+  #scroll2 {
+    display: none;
+  }
+  #scroll3 {
+    display: none;
+  }
+  #scroll4 {
+    display: none;
+  }
+  #scroll5 {
+    display: none;
+  }
+  #scroll6 {
+    display: none;
+  }
+  #scroll7 {
+    display: none;
+  }
+  #scroll8 {
+    display: none;
+  }
+  #tab_scroll1 {
+    background-image: url(./desktop_zurag/move7.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 689px;
+    height: 368px;
+  }
+  #tab_scroll2 {
+    background-image: url(./desktop_zurag/move2.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 689px;
+    height: 368px;
+  }
+  #tab_scroll3 {
+    background-image: url(./desktop_zurag/move3.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 689px;
+    height: 368px;
+  }
+  #tab_scroll4 {
+    background-image: url(./desktop_zurag/move4.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 689px;
+    height: 368px;
+  }
+  #tab_scroll5 {
+    background-image: url(./desktop_zurag/move5.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 689px;
+    height: 368px;
+  }
+  #tab_scroll6 {
+    background-image: url(./desktop_zurag/move6.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 689px;
+    height: 368px;
+  }
+  #tab_scroll7 {
+    background-image: url(./desktop_zurag/move8.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 689px;
+    height: 368px;
+  }
+  #tab_scroll8 {
+    background-image: url(./desktop_zurag/move1.png);
+    background-size: cover;
+    background-position: center;
+    width: 689px;
+    height: 368px;
+  }
+  #animation1 {
+    display: none;
+  }
+  #animation2 {
+    display: none;
+  }
+  #animation3 {
+    display: none;
+  }
+  #animation4 {
+    display: none;
+  }
+  #animation5 {
+    display: none;
+  }
+  #animation6 {
+    display: none;
+  }
+  #animation7 {
+    display: none;
+  }
+  #tablet_animation1 {
+    background-image: url(./desktop_zurag/ani2.png);
+    background-position: center;
+    background-size: cover;
+    width: 286px;
+    height: 161px;
+  }
+  #tablet_animation1 {
+    background-image: url(./desktop_zurag/ani1.png);
+    background-position: center;
+    background-size: cover;
+    width: 286px;
+    height: 161px;
+  }
+  #tablet_animation1 {
+    background-image: url(./desktop_zurag/ani3.png);
+    background-position: center;
+    background-size: cover;
+    width: 286px;
+    height: 161px;
+  }
+}

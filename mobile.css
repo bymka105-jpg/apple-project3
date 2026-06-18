@@ -1,0 +1,201 @@
+@media (min-width: 390px) and (max-width: 767px) {
+  #header_text_container {
+    display: none;
+  }
+  .menu_icon {
+    display: flex;
+  }
+  #header_container {
+    display: flex;
+    justify-content: space-between;
+  }
+  #big_tidle {
+    display: flex;
+    justify-content: center;
+  }
+  #mini_tidle {
+    width: 328px;
+    height: 37px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    padding-top: 0%;
+  }
+  .hero1 {
+    display: none;
+  }
+  .hero2 {
+    display: none;
+  }
+  .hero3 {
+    display: none;
+  }
+  #phone_hero1 {
+    background-image: url(./desktop_zurag/mobile1.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 500px;
+  }
+  #phone_hero2 {
+    background-image: url(./desktop_zurag/mobile2.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 500px;
+  }
+  #phone_hero3 {
+    background-image: url(./desktop_zurag/ipad.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+  }
+  .warp_hero1 {
+    display: none;
+  }
+  .warp_hero2 {
+    display: none;
+  }
+  .warp_hero3 {
+    display: none;
+  }
+  .warp_hero4 {
+    display: none;
+  }
+  .warp_hero5 {
+    display: none;
+  }
+  .warp_hero6 {
+    display: none;
+  }
+  #mobile_warp1 {
+    background-image: url(./desktop_zurag/air_pod4.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+  }
+  #mobile_warp2 {
+    background-image: url(./desktop_zurag/watch_two.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+  }
+  #mobile_warp3 {
+    background-image: url(./desktop_zurag/macbook_two.png);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+  }
+  #mobile_warp4 {
+    background-image: url(./desktop_zurag/msr.png);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+  }
+  #mobile_warp5 {
+    background-image: url(./desktop_zurag/phone_logos.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+  }
+  #mobile_warp6 {
+    background-image: url(./desktop_zurag/apple_two.png);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 500px;
+  }
+  #scroll1 {
+    display: none;
+  }
+  #scroll2 {
+    display: none;
+  }
+  #scroll3 {
+    display: none;
+  }
+  #scroll4 {
+    display: none;
+  }
+  #scroll5 {
+    display: none;
+  }
+  #scroll6 {
+    display: none;
+  }
+  #scroll7 {
+    display: none;
+  }
+  #scroll8 {
+    display: none;
+  }
+  #mobile_scroll1 {
+    background-image: url(./desktop_zurag/mobile_scroll1.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100vw;
+    height: 495px;
+  }
+  #mobile_scroll2 {
+    background-image: url(./desktop_zurag/mobile_scroll2.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100vw;
+    height: 495px;
+  }
+  #mobile_scroll3 {
+    background-image: url(./desktop_zurag/mobile_scroll3.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100vw;
+    height: 495px;
+  }
+  #mobile_scroll4 {
+    background-image: url(./desktop_zurag/mobile_scroll4.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100vw;
+    height: 495px;
+  }
+  #animation1 {
+    display: none;
+  }
+  #animation2 {
+    display: none;
+  }
+  #animation3 {
+    display: none;
+  }
+  #animation4 {
+    display: none;
+  }
+  #animation5 {
+    display: none;
+  }
+  #animation6 {
+    display: none;
+  }
+  #animation7 {
+    display: none;
+  }
+  #mobile_animation1 {
+    background-image: url(./desktop_zurag/mobile_ani.png);
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 160px;
+  }
+  #mobile_animation2 {
+    background-image: url(./desktop_zurag/Link.png);
+    background-size: cover;
+    background-position: center;
+    width: 100vw;
+    height: 160px;
+  }
+}
